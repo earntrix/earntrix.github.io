@@ -1,6 +1,6 @@
 # Earntrix website
 
-The public pages for the Earntrix iPhone app, published with GitHub Pages at https://drakekrausapple.github.io/
+The public pages for the Earntrix iPhone app, published with GitHub Pages at https://earntrix.github.io/
 
 - `privacy/` and `privacidad/`: the privacy policy (English and Spanish), the Privacy Policy URL for App Store Connect
 - `support/` and `soporte/`: the support page, the Support URL for App Store Connect
